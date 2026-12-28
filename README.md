@@ -1,1 +1,1 @@
-"# Zerodha Clone (learning project, not affiliated with Zerodha)" 
+# Zerodha Clone (learning project, not affiliated with Zerodha)
